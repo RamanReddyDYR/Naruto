@@ -1,0 +1,429 @@
+{
+  "germany_mncs": {
+    "Siemens AG": {
+      "headquarters": "Munich, Germany",
+      "focus_areas": [
+        "Industrial Automation",
+        "Digital Industries",
+        "Smart Infrastructure"
+      ],
+      "international_programs": "Siemens Graduate Program",
+      "career_portal": "https://jobs.siemens.com",
+      "english_workplace": true,
+      "key_locations": [
+        "Munich",
+        "Berlin",
+        "Erlangen"
+      ],
+      "typical_roles": [
+        "Automation Engineer",
+        "Control Systems Engineer",
+        "R&D Engineer"
+      ]
+    },
+    "Bosch Group": {
+      "headquarters": "Stuttgart, Germany",
+      "focus_areas": [
+        "Mobility Solutions",
+        "Industrial Technology",
+        "IoT"
+      ],
+      "international_programs": "Bosch Trainee Program",
+      "career_portal": "https://careers.bosch.com",
+      "english_workplace": true,
+      "key_locations": [
+        "Stuttgart",
+        "Munich",
+        "Dresden"
+      ],
+      "typical_roles": [
+        "Systems Engineer",
+        "Product Development Engineer",
+        "Manufacturing Engineer"
+      ]
+    },
+    "BMW Group": {
+      "headquarters": "Munich, Germany",
+      "focus_areas": [
+        "Automotive Manufacturing",
+        "Electric Mobility",
+        "Production Technology"
+      ],
+      "international_programs": "BMW Group Graduate Programme",
+      "career_portal": "https://www.bmwgroup.jobs",
+      "english_workplace": true,
+      "key_locations": [
+        "Munich",
+        "Leipzig",
+        "Regensburg"
+      ],
+      "typical_roles": [
+        "Production Engineer",
+        "Automation Specialist",
+        "Quality Engineer"
+      ]
+    },
+    "Mercedes-Benz Group": {
+      "headquarters": "Stuttgart, Germany",
+      "focus_areas": [
+        "Automotive Technology",
+        "Manufacturing Innovation",
+        "Digitalization"
+      ],
+      "international_programs": "Mercedes-Benz International Graduate Program",
+      "career_portal": "https://group.mercedes-benz.com/careers",
+      "english_workplace": true,
+      "key_locations": [
+        "Stuttgart",
+        "Bremen",
+        "Sindelfingen"
+      ],
+      "typical_roles": [
+        "Manufacturing Engineer",
+        "Process Engineer",
+        "Automation Engineer"
+      ]
+    },
+    "SAP SE": {
+      "headquarters": "Walldorf, Germany",
+      "focus_areas": [
+        "Enterprise Software",
+        "Industry 4.0",
+        "IoT Solutions"
+      ],
+      "international_programs": "SAP University Alliances",
+      "career_portal": "https://jobs.sap.com",
+      "english_workplace": true,
+      "key_locations": [
+        "Walldorf",
+        "Berlin",
+        "Munich"
+      ],
+      "typical_roles": [
+        "Solutions Engineer",
+        "Technical Consultant",
+        "Development Engineer"
+      ]
+    },
+    "BASF SE": {
+      "headquarters": "Ludwigshafen, Germany",
+      "focus_areas": [
+        "Chemical Manufacturing",
+        "Process Automation",
+        "Digital Solutions"
+      ],
+      "international_programs": "BASF International Graduate Program",
+      "career_portal": "https://careers.basf.com",
+      "english_workplace": true,
+      "key_locations": [
+        "Ludwigshafen",
+        "Berlin",
+        "Cologne"
+      ],
+      "typical_roles": [
+        "Process Engineer",
+        "Automation Engineer",
+        "Plant Engineer"
+      ]
+    }
+  },
+  "japan_mncs": {
+    "Toyota Motor Corporation": {
+      "headquarters": "Toyota City, Japan",
+      "focus_areas": [
+        "Automotive Manufacturing",
+        "Production Systems",
+        "Robotics"
+      ],
+      "international_programs": "Toyota Global Graduate Program",
+      "career_portal": "https://global.toyota/en/careers",
+      "english_workplace": true,
+      "key_locations": [
+        "Toyota City",
+        "Tokyo",
+        "Osaka"
+      ],
+      "typical_roles": [
+        "Production Engineer",
+        "Manufacturing Systems Engineer",
+        "Quality Control Engineer"
+      ]
+    },
+    "Honda Motor Co., Ltd.": {
+      "headquarters": "Tokyo, Japan",
+      "focus_areas": [
+        "Automotive Technology",
+        "Robotics",
+        "Power Products"
+      ],
+      "international_programs": "Honda Global Internship",
+      "career_portal": "https://www.honda.com/careers",
+      "english_workplace": true,
+      "key_locations": [
+        "Tokyo",
+        "Saitama",
+        "Suzuka"
+      ],
+      "typical_roles": [
+        "R&D Engineer",
+        "Manufacturing Engineer",
+        "Systems Integration Engineer"
+      ]
+    },
+    "Panasonic Corporation": {
+      "headquarters": "Osaka, Japan",
+      "focus_areas": [
+        "Electronics Manufacturing",
+        "Automotive Systems",
+        "Industrial Solutions"
+      ],
+      "international_programs": "Panasonic Cross Value Program",
+      "career_portal": "https://careers.panasonic.com",
+      "english_workplace": true,
+      "key_locations": [
+        "Osaka",
+        "Tokyo",
+        "Yokohama"
+      ],
+      "typical_roles": [
+        "Product Development Engineer",
+        "Manufacturing Engineer",
+        "Test Engineer"
+      ]
+    },
+    "Mitsubishi Electric Corporation": {
+      "headquarters": "Tokyo, Japan",
+      "focus_areas": [
+        "Factory Automation",
+        "Industrial Systems",
+        "Power Electronics"
+      ],
+      "international_programs": "Mitsubishi Electric Global Recruitment",
+      "career_portal": "https://www.mitsubishielectric.com/careers",
+      "english_workplace": true,
+      "key_locations": [
+        "Tokyo",
+        "Nagoya",
+        "Fukuoka"
+      ],
+      "typical_roles": [
+        "Control Systems Engineer",
+        "Automation Engineer",
+        "Field Application Engineer"
+      ]
+    },
+    "Fanuc Corporation": {
+      "headquarters": "Yamanashi, Japan",
+      "focus_areas": [
+        "Industrial Robotics",
+        "CNC Systems",
+        "Factory Automation"
+      ],
+      "international_programs": "FANUC Global Career Program",
+      "career_portal": "https://www.fanuc.co.jp/en/careers",
+      "english_workplace": true,
+      "key_locations": [
+        "Yamanashi",
+        "Tokyo",
+        "Nagoya"
+      ],
+      "typical_roles": [
+        "Robotics Engineer",
+        "Applications Engineer",
+        "Systems Integration Engineer"
+      ]
+    },
+    "Sony Corporation": {
+      "headquarters": "Tokyo, Japan",
+      "focus_areas": [
+        "Electronics Manufacturing",
+        "Automation Systems",
+        "Semiconductor Technology"
+      ],
+      "international_programs": "Sony Global Graduate Program",
+      "career_portal": "https://www.sony.com/careers",
+      "english_workplace": true,
+      "key_locations": [
+        "Tokyo",
+        "Osaka",
+        "Kumamoto"
+      ],
+      "typical_roles": [
+        "Manufacturing Engineer",
+        "Process Development Engineer",
+        "Quality Assurance Engineer"
+      ]
+    },
+    "Omron Corporation": {
+      "headquarters": "Kyoto, Japan",
+      "focus_areas": [
+        "Industrial Automation",
+        "Sensing Technology",
+        "Control Systems"
+      ],
+      "international_programs": "Omron International Talent Program",
+      "career_portal": "https://careers.omron.com",
+      "english_workplace": true,
+      "key_locations": [
+        "Kyoto",
+        "Tokyo",
+        "Osaka"
+      ],
+      "typical_roles": [
+        "Automation Engineer",
+        "Sales Engineer",
+        "Technical Support Engineer"
+      ]
+    }
+  },
+  "job_platforms": {
+    "Global Platforms": {
+      "LinkedIn": {
+        "url": "https://www.linkedin.com/jobs",
+        "search_tips": "Use filters: 'Germany OR Japan', 'Manufacturing', 'Automation', 'Robotics'",
+        "english_filter": "Language: English"
+      },
+      "Indeed": {
+        "url": "https://indeed.com",
+        "search_tips": "Country-specific sites: indeed.de (Germany), indeed.com (Japan section)",
+        "english_filter": "Use 'English' in job description search"
+      },
+      "Glassdoor": {
+        "url": "https://www.glassdoor.com",
+        "search_tips": "Company reviews and salary insights",
+        "english_filter": "Filter by multinational companies"
+      }
+    },
+    "Germany-Specific": {
+      "StepStone": {
+        "url": "https://www.stepstone.de",
+        "search_tips": "Leading German job platform",
+        "english_filter": "Search 'English' + technical terms"
+      },
+      "XING": {
+        "url": "https://www.xing.com/jobs",
+        "search_tips": "German professional network",
+        "english_filter": "International companies section"
+      },
+      "Jobs.de": {
+        "url": "https://www.jobs.de",
+        "search_tips": "Engineering jobs in Germany",
+        "english_filter": "Filter by international companies"
+      }
+    },
+    "Japan-Specific": {
+      "Japan-jobs.com": {
+        "url": "https://www.japan-jobs.com",
+        "search_tips": "English-speaking jobs in Japan",
+        "english_filter": "All jobs are English-friendly"
+      },
+      "GaijinPot Jobs": {
+        "url": "https://jobs.gaijinpot.com",
+        "search_tips": "Jobs for foreigners in Japan",
+        "english_filter": "Specifically for English speakers"
+      },
+      "CareerCross": {
+        "url": "https://www.careercross.com",
+        "search_tips": "Bilingual jobs in Japan",
+        "english_filter": "English proficiency required jobs"
+      }
+    }
+  },
+  "search_strategies": {
+    "Primary Keywords": [
+      "Manufacturing Engineer",
+      "Automation Engineer",
+      "Robotics Engineer",
+      "Control Systems Engineer",
+      "Process Engineer",
+      "Industrial Engineer",
+      "Systems Integration Engineer",
+      "Production Engineer",
+      "Quality Engineer",
+      "R&D Engineer"
+    ],
+    "Technical Keywords": [
+      "PLC Programming",
+      "SCADA",
+      "Industry 4.0",
+      "IoT",
+      "Machine Learning",
+      "Artificial Intelligence",
+      "Computer Vision",
+      "Embedded Systems",
+      "Motor Control",
+      "Power Electronics"
+    ],
+    "Language Combinations": [
+      "English + Manufacturing + Germany",
+      "English + Automation + Japan",
+      "International + Robotics + EEE",
+      "Multinational + Engineering + Graduate",
+      "Global + Manufacturing + English Speaking"
+    ],
+    "Company-Specific Searches": [
+      "Siemens Graduate Program",
+      "Toyota International Recruitment",
+      "Bosch Trainee Program",
+      "Panasonic Global Careers",
+      "BMW International Graduate"
+    ]
+  },
+  "application_requirements": {
+    "Documents Required": [
+      "Updated Resume/CV (European/Japanese format)",
+      "Cover Letter (customized per application)",
+      "Educational Transcripts",
+      "English Proficiency Certificates (TOEFL/IELTS)",
+      "Portfolio of Technical Projects",
+      "Letters of Recommendation",
+      "Work Authorization Documents"
+    ],
+    "Technical Certifications": [
+      "PLC Programming Certifications",
+      "Six Sigma Certification",
+      "Project Management (PMP/PRINCE2)",
+      "ISO Quality Standards Knowledge",
+      "Safety Certifications (relevant to country)",
+      "Software Proficiency (AutoCAD, MATLAB, LabVIEW)"
+    ],
+    "Soft Skills Preparation": [
+      "Cross-cultural Communication",
+      "International Business Etiquette",
+      "Language Learning (German/Japanese basics)",
+      "Remote Work Experience",
+      "Team Leadership Examples",
+      "Problem-solving Case Studies"
+    ]
+  },
+  "action_plan": {
+    "Phase 1 - Preparation (Week 1-2)": [
+      "Update resume to highlight EEE background and relevant projects",
+      "Research visa requirements for Germany and Japan",
+      "Create LinkedIn profile optimized for international opportunities",
+      "Prepare portfolio showcasing automation/robotics projects",
+      "Draft template cover letters for different types of companies"
+    ],
+    "Phase 2 - Active Search (Week 3-6)": [
+      "Apply to specific graduate programs mentioned above",
+      "Set up job alerts on all major platforms with relevant keywords",
+      "Network with professionals on LinkedIn in target companies",
+      "Attend virtual career fairs and webinars",
+      "Contact university career services for alumni connections"
+    ],
+    "Phase 3 - Application & Follow-up (Week 7-12)": [
+      "Submit applications to 20-30 carefully selected positions",
+      "Follow up on applications after 1-2 weeks",
+      "Prepare for technical interviews (brush up on core EEE concepts)",
+      "Practice behavioral interviews focusing on international experience",
+      "Research specific company cultures and values"
+    ],
+    "Phase 4 - Interview & Negotiation (Week 13+)": [
+      "Schedule interviews (be flexible with time zones)",
+      "Prepare for multiple interview rounds",
+      "Research salary ranges and benefits packages",
+      "Negotiate job offer terms including relocation assistance",
+      "Plan visa application and relocation timeline"
+    ]
+  }
+}

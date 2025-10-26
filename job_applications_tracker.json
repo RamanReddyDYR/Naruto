@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "company": "Siemens AG",
+    "position": "Graduate Automation Engineer",
+    "country": "Germany",
+    "application_date": "2025-10-20",
+    "status": "Under Review",
+    "job_url": "https://jobs.siemens.com/jobs/12345",
+    "notes": "Applied through graduate program portal | 2025-10-26: Received confirmation email",
+    "follow_up_date": "2025-11-03T00:00:00",
+    "last_updated": "2025-10-26T07:52:00.027668"
+  },
+  {
+    "id": 2,
+    "company": "Toyota Motor Corporation",
+    "position": "Manufacturing Systems Engineer",
+    "country": "Japan",
+    "application_date": "2025-10-22",
+    "status": "Interview Scheduled",
+    "job_url": "https://global.toyota/careers/67890",
+    "notes": "Referred by LinkedIn connection | 2025-10-26: Phone interview scheduled for next week",
+    "follow_up_date": "2025-11-05T00:00:00",
+    "last_updated": "2025-10-26T07:52:00.027687"
+  },
+  {
+    "id": 3,
+    "company": "Bosch Group",
+    "position": "R&D Engineer - Industrial Technology",
+    "country": "Germany",
+    "application_date": "2025-10-24",
+    "status": "Applied",
+    "job_url": "https://careers.bosch.com/jobs/54321",
+    "notes": "Applied directly to hiring manager",
+    "follow_up_date": "2025-11-07T00:00:00",
+    "last_updated": "2025-10-26T07:52:00.027666"
+  }
+]

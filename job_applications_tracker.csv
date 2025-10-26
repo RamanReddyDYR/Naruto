@@ -1,0 +1,4 @@
+id,company,position,country,application_date,status,job_url,notes,follow_up_date,last_updated
+1,Siemens AG,Graduate Automation Engineer,Germany,2025-10-20,Under Review,https://jobs.siemens.com/jobs/12345,Applied through graduate program portal | 2025-10-26: Received confirmation email,2025-11-03T00:00:00,2025-10-26T07:52:00.027668
+2,Toyota Motor Corporation,Manufacturing Systems Engineer,Japan,2025-10-22,Interview Scheduled,https://global.toyota/careers/67890,Referred by LinkedIn connection | 2025-10-26: Phone interview scheduled for next week,2025-11-05T00:00:00,2025-10-26T07:52:00.027687
+3,Bosch Group,R&D Engineer - Industrial Technology,Germany,2025-10-24,Applied,https://careers.bosch.com/jobs/54321,Applied directly to hiring manager,2025-11-07T00:00:00,2025-10-26T07:52:00.027666
